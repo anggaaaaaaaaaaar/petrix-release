@@ -1,6 +1,13 @@
-# Petrix releases
+<h1 align="center">Petrix</h1>
 
-Prebuilt binaries of [Petrix](https://github.com/anggaaaaaaaaaaar/petrix), a desktop pet that shows what your coding agent is doing. This repo holds only release assets and notes; the code lives in the main repo.
+<p align="center"><img src="https://raw.githubusercontent.com/anggaaaaaaaaaaar/petrix/main/docs/assets/pets.png" alt="The four built-in pets: Slime, Robot, Ghost and Devling" width="720"></p>
+
+<p align="center">A small desktop pet that shows what your coding agent is doing.<br>
+Linux, Wayland, built for KDE Plasma first.</p>
+
+---
+
+This repo holds release binaries and notes for [Petrix](https://github.com/anggaaaaaaaaaaar/petrix). The source code, issues and documentation live there; this repo stays small so releases don't carry the whole history.
 
 Supported: Linux x86_64, tested on Fedora KDE Plasma (Wayland).
 
@@ -28,6 +35,12 @@ Make sure `~/.local/bin` is on your `PATH`. To connect Claude Code:
 petrix hooks install claude-code
 ```
 
+Want to build from source, see what it does, or make your own pet? See the [petrix repo](https://github.com/anggaaaaaaaaaaar/petrix).
+
 ## Versions
 
 Semantic versioning, starting at `0.1.0`. While the major number is 0, minor releases may change behaviour. Tags look like `v0.1.0` and match the version in the main repo's `Cargo.toml`. See [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
