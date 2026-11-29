@@ -37,6 +37,15 @@ petrix hooks install claude-code
 
 Want to build from source, see what it does, or make your own pet? See the [petrix repo](https://github.com/anggaaaaaaaaaaar/petrix).
 
+## Update
+
+```sh
+petrix --version   # which version you have
+petrix update      # is there a newer release? prints the upgrade command, installs nothing
+```
+
+To upgrade, run the install script again. It replaces the binary and leaves your settings and pets alone. Quit a running Petrix first, or restart it afterwards.
+
 ## Versions
 
 Semantic versioning, starting at `0.1.0`. While the major number is 0, minor releases may change behaviour. Tags look like `v0.1.0` and match the version in the main repo's `Cargo.toml`. See [CHANGELOG.md](CHANGELOG.md).
