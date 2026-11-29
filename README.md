@@ -6,15 +6,16 @@ Supported: Linux x86_64, tested on Fedora KDE Plasma (Wayland).
 
 ## Install on Fedora
 
-The pet overlay is a native Wayland client, so `gtk-layer-shell` is not needed. The binary still links the Tauri runtime, which needs:
+Run the install script. It checks for the runtime dependencies (the pet overlay is a native Wayland client, so `gtk-layer-shell` is not needed; the binary still links the Tauri runtime, which needs `gtk3`, `webkit2gtk4.1` and `libappindicator-gtk3`), installs any that are missing via `dnf`, downloads the latest release, verifies its checksum, and installs the binary to `~/.local/bin`:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/anggaaaaaaaaaaar/petrix-release/main/install.sh | bash
+```
+
+Or do it by hand:
 
 ```sh
 sudo dnf install gtk3 webkit2gtk4.1 libappindicator-gtk3
-```
-
-Download the latest tarball and its checksum from the [Releases page](../../releases), then:
-
-```sh
 sha256sum -c petrix-<version>-linux-x86_64.tar.gz.sha256
 tar xzf petrix-<version>-linux-x86_64.tar.gz
 install -Dm755 petrix-<version>-linux-x86_64/petrix ~/.local/bin/petrix
