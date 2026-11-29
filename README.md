@@ -1,6 +1,6 @@
 <h1 align="center">Petrix</h1>
 
-<p align="center"><img src="docs/assets/pets.png" alt="The seven built-in pets: Slime, Robot, Ghost, Devling, Bluebolt, Starry and Coco" width="720"></p>
+<p align="center"><img src="docs/assets/pets.png?v=2" alt="The seven built-in pets: Slime, Robot, Ghost, Devling, Bluebolt, Starry and Coco" width="720"></p>
 
 <p align="center">A small desktop pet that shows what your coding agent is doing.<br>
 Linux, Wayland, built for KDE Plasma first.</p>
