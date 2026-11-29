@@ -35,6 +35,13 @@ if [ -z "$asset_url" ]; then
   exit 1
 fi
 tarball="$(basename "$asset_url")"
+new="${tarball#petrix-}"; new="${new%%-linux*}"
+old="$("$BIN_DIR/petrix" --version 2>/dev/null | awk '{print $2}' || true)"
+if [ "$old" = "$new" ]; then
+  echo "Petrix $old is already the latest version."
+  exit 0
+fi
+[ -n "$old" ] && echo "Upgrading Petrix $old -> $new" || echo "Installing Petrix $new"
 
 echo "Downloading $tarball..."
 curl -fsSLO "$asset_url"
@@ -46,7 +53,7 @@ dir="${tarball%.tar.gz}"
 mkdir -p "$BIN_DIR"
 install -Dm755 "$dir/petrix" "$BIN_DIR/petrix"
 
-echo "Installed to $BIN_DIR/petrix"
+echo "Installed to $BIN_DIR/petrix (settings and pets in ~/.config and ~/.local/share are untouched)"
 case ":$PATH:" in
   *":$BIN_DIR:"*) ;;
   *) echo "Note: $BIN_DIR is not on your PATH. Add it to your shell profile." ;;
